@@ -2,7 +2,7 @@ package javaapplication6;
 
 import java.util.Random;
 
-// NUEVA: Clase para almacenar el resultado de la desviación con la ruta elegida
+    // NUEVA: Clase para almacenar el resultado de la desviación con la ruta elegida
 class ResultadoDesviacion {
 	public final Punto P1, P2;
 	public final EjemploEntrenamiento.TipoRuta tipoRuta;
@@ -59,7 +59,7 @@ public class GeneradorDatos {
 		double medioY = (obst.inicio.y + obst.fin.y) / 2;
 		
 		// CORREGIR: Aumentar distancia base de desvío
-		double distDesviacion = Math.max(3.0, longitud + 1.0); // Era muy pequeña
+		double distDesviacion = Math.max(3.0, longitud + 0.1); // Era muy pequeña
 		
 		// Generar dos puntos de desvío a cada lado del obstáculo
 		Punto P1 = new Punto(medioX + perpX * distDesviacion, medioY + perpY * distDesviacion);
